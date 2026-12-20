@@ -19,4 +19,7 @@ I'm a Cybersecurity student with a growing interest in AI, automation, and softw
 ![](https://github-readme-stats.shion.dev/api?username=AyeshaErum&theme=react&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AyeshaErum&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
+# 🧱 3D Contributions:
+![](./profile-3d-contrib/profile-night-rainbow.svg)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
